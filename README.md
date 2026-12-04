@@ -43,11 +43,19 @@ Two-wheel robotic platform using inertial sensing and PID feedback for dynamic s
 
 <!-- PROJECT 04 START: edit or remove this entire block -->
 
-## 04 · Desk-Bot
+## 04 · [Desk-Bot](https://github.com/dulwandahan/ESP32-Companion-Robot)
 
-Interactive embedded device with touchscreen control, animated expressions, microSD media, real-time clock and Wi-Fi.
+**Description**
 
-**Technologies:** ESP32 · SPI · RTC
+Interactive ESP32-based companion robot featuring touchscreen
+control, animated expressions, microSD media playback,
+real-time clock and Wi-Fi connectivity.
+
+**Technologies:** ESP32 · C++ · SPI · I²C · RTC · MPU6050
+
+**Repository:** [View Source Code →](https://github.com/dulwandahan/ESP32-Companion-Robot)
+
+---
 
 
 <!-- PROJECT 04 END -->
