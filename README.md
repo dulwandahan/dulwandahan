@@ -10,13 +10,19 @@ Computer Systems Engineering undergraduate at the Sri Lanka Institute of Informa
 
 <!-- PROJECT 01 START: edit or remove this entire block -->
 
-## 01 · Aqua Pure Pilot
+## 01 · [Aqua Pure Pilot](https://github.com/dulwandahan/Aqua-Pure-Pilot)
 
-Autonomous floating-waste collection using computer vision, GPS and a conveyor-based collection and discharge mechanism.
+**Description**
 
-**Technologies:** ESP32-CAM · YOLO · GPS
+Autonomous and manually controlled floating-waste collection
+robot integrating YOLO-based object detection, GPS navigation,
+and a conveyor-based waste collection mechanism.
 
+**Technologies:** ESP32 · ESP32-CAM · YOLO · GPS · IoT
 
+**Repository:** [View Project Repository →](https://github.com/dulwandahan/Aqua-Pure-Pilot)
+
+---
 <!-- PROJECT 01 END -->
 
 <!-- PROJECT 02 START: edit or remove this entire block -->
