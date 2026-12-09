@@ -27,12 +27,20 @@ and a conveyor-based waste collection mechanism.
 
 <!-- PROJECT 02 START: edit or remove this entire block -->
 
-## 02 · Micromouse
+## 02 · [Micromouse](https://github.com/dulwandahan/STM32-Micromouse)
 
-Autonomous maze navigation using Flood Fill, four time-of-flight sensors and PWM-controlled N20 motors.
+**Description**
 
-**Technologies:** STM32 · Flood Fill · I²C
+Autonomous maze-solving robot integrating flood-fill path
+planning, four ToF sensors, encoder-based PID motion control
+and a custom laser-cut chassis. Successfully solved a
+complete maze.
 
+**Technologies:** STM32 · C++ · Flood Fill · PID · ToF · I²C
+
+**Repository:** [View Project Repository →](https://github.com/dulwandahan/STM32-Micromouse)
+
+---
 
 <!-- PROJECT 02 END -->
 
